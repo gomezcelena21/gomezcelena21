@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0a08,100:5a4026&text=Celena%20Bel%C3%A9n%20G%C3%B3mez&fontColor=e6c89a&fontSize=44&fontAlignY=38&desc=Ciencia%20de%20Datos%20%C2%B7%20IA%20%C2%B7%20QA%20Testing&descColor=c9a87a&descSize=18&descAlignY=58" alt="Celena Belén Gómez" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=140&color=0:140d24,100:6d4aa8" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1400&color=E6C89A&center=true&vCenter=true&width=640&lines=Crear+tecnolog%C3%ADa+para+las+personas;Estudiante+de+Ciencia+de+Datos+e+IA;Construyo+proyectos+reales+con+prop%C3%B3sito" alt="Crear tecnología para las personas" />
+# Celena Belén Gómez
+
+**Ciencia de Datos · IA · QA Testing**
+
+*Crear tecnología para las personas*
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gomezcelena21.github.io-1a1410?style=for-the-badge&logo=githubpages&logoColor=e6c89a&labelColor=0d0a08)](https://gomezcelena21.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-celena--gomez-1a1410?style=for-the-badge&logo=linkedin&logoColor=e6c89a&labelColor=0d0a08)](https://www.linkedin.com/in/celena-gomez/)
-[![CG Studio](https://img.shields.io/badge/CG%20Studio-Dise%C3%B1o%20y%20Web-1a1410?style=for-the-badge&logo=vercel&logoColor=e6c89a&labelColor=0d0a08)](https://cgstudio-design.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gomezcelena21.github.io-6d4aa8?style=flat-square&labelColor=1a1228)](https://gomezcelena21.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-celena--gomez-6d4aa8?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1228)](https://www.linkedin.com/in/celena-gomez/)
+[![CG Studio](https://img.shields.io/badge/CG%20Studio-Dise%C3%B1o%20y%20Web-6d4aa8?style=flat-square&labelColor=1a1228)](https://cgstudio-design.vercel.app/)
 
 </div>
 
@@ -43,18 +47,18 @@ Creo que la tecnología tiene sentido cuando mejora la vida de las personas. Por
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-1a1410?style=flat-square&logo=python&logoColor=e6c89a)
-![Pandas](https://img.shields.io/badge/Pandas-1a1410?style=flat-square&logo=pandas&logoColor=e6c89a)
-![SQL](https://img.shields.io/badge/SQL-1a1410?style=flat-square&logo=postgresql&logoColor=e6c89a)
-![Power BI](https://img.shields.io/badge/Power%20BI-1a1410?style=flat-square&logo=powerbi&logoColor=e6c89a)
-![Flask](https://img.shields.io/badge/Flask-1a1410?style=flat-square&logo=flask&logoColor=e6c89a)
-![Docker](https://img.shields.io/badge/Docker-1a1410?style=flat-square&logo=docker&logoColor=e6c89a)
-![AWS](https://img.shields.io/badge/AWS-1a1410?style=flat-square&logo=amazonwebservices&logoColor=e6c89a)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1410?style=flat-square&logo=javascript&logoColor=e6c89a)
-![HTML5](https://img.shields.io/badge/HTML5-1a1410?style=flat-square&logo=html5&logoColor=e6c89a)
-![CSS3](https://img.shields.io/badge/CSS3-1a1410?style=flat-square&logo=css3&logoColor=e6c89a)
-![Git](https://img.shields.io/badge/Git-1a1410?style=flat-square&logo=git&logoColor=e6c89a)
-![Jira](https://img.shields.io/badge/Jira-1a1410?style=flat-square&logo=jira&logoColor=e6c89a)
+![Python](https://img.shields.io/badge/Python-2a1a4a?style=flat-square&logo=python&logoColor=c9b3f0)
+![Pandas](https://img.shields.io/badge/Pandas-2a1a4a?style=flat-square&logo=pandas&logoColor=c9b3f0)
+![SQL](https://img.shields.io/badge/SQL-2a1a4a?style=flat-square&logo=postgresql&logoColor=c9b3f0)
+![Power BI](https://img.shields.io/badge/Power%20BI-2a1a4a?style=flat-square&logo=powerbi&logoColor=c9b3f0)
+![Flask](https://img.shields.io/badge/Flask-2a1a4a?style=flat-square&logo=flask&logoColor=c9b3f0)
+![Docker](https://img.shields.io/badge/Docker-2a1a4a?style=flat-square&logo=docker&logoColor=c9b3f0)
+![AWS](https://img.shields.io/badge/AWS-2a1a4a?style=flat-square&logo=amazonwebservices&logoColor=c9b3f0)
+![JavaScript](https://img.shields.io/badge/JavaScript-2a1a4a?style=flat-square&logo=javascript&logoColor=c9b3f0)
+![HTML5](https://img.shields.io/badge/HTML5-2a1a4a?style=flat-square&logo=html5&logoColor=c9b3f0)
+![CSS3](https://img.shields.io/badge/CSS3-2a1a4a?style=flat-square&logo=css3&logoColor=c9b3f0)
+![Git](https://img.shields.io/badge/Git-2a1a4a?style=flat-square&logo=git&logoColor=c9b3f0)
+![Jira](https://img.shields.io/badge/Jira-2a1a4a?style=flat-square&logo=jira&logoColor=c9b3f0)
 
 </div>
 
@@ -77,6 +81,6 @@ Estoy abierta a colaboraciones, oportunidades y conversaciones sobre datos, IA y
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?section=footer&type=waving&height=120&color=0:5a4026,100:0d0a08" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:6d4aa8,100:140d24" alt="" />
 
 </div>
