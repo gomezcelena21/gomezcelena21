@@ -6,7 +6,7 @@
 
 **Ciencia de Datos · IA · QA Testing**
 
-*Crear tecnología para las personas*
+*Crear tecnología para las personas* 💜
 
 <br/>
 
@@ -18,19 +18,28 @@
 
 ---
 
-## Sobre mí
+## 👩‍💻 Sobre mí
 
 Soy de Lomas de Zamora, Buenos Aires. Estudio la **Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial** (IFTS 12) y me formo en Big Data, QA y nube.
 
 Creo que la tecnología tiene sentido cuando mejora la vida de las personas. Por eso cada proyecto que construyo nace de un porqué propio: una necesidad real, una idea, alguien a quien quiero ayudar.
 
-- Curiosidad intelectual y aprendizaje autodirigido
-- Tecnología con propósito
-- Lo que construyo tiene que ser confiable: probar bien es parte del trabajo
+- 🌱 Curiosidad intelectual y aprendizaje autodirigido
+- 💡 Tecnología con propósito
+- 🧪 Lo que construyo tiene que ser confiable: probar bien es parte del trabajo
+- 🤝 Abierta a colaborar en proyectos de datos, IA y tecnología
 
 ---
 
-## Proyectos destacados
+## 🔭 Ahora estoy
+
+- 🎓 Cursando la Tecnicatura en Ciencia de Datos e IA en el IFTS 12
+- 📊 Profundizando en Big Data, QA y nube
+- 🛠️ Construyendo proyectos propios de datos, IA y web
+
+---
+
+## 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Tecnologías |
 | --- | --- | --- |
@@ -43,28 +52,39 @@ Creo que la tecnología tiene sentido cuando mejora la vida de las personas. Por
 
 ---
 
-## Herramientas
+## 🧰 Herramientas
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-2a1a4a?style=flat-square&logo=python&logoColor=c9b3f0)
-![Pandas](https://img.shields.io/badge/Pandas-2a1a4a?style=flat-square&logo=pandas&logoColor=c9b3f0)
-![SQL](https://img.shields.io/badge/SQL-2a1a4a?style=flat-square&logo=postgresql&logoColor=c9b3f0)
-![Power BI](https://img.shields.io/badge/Power%20BI-2a1a4a?style=flat-square&logo=powerbi&logoColor=c9b3f0)
-![Flask](https://img.shields.io/badge/Flask-2a1a4a?style=flat-square&logo=flask&logoColor=c9b3f0)
-![Docker](https://img.shields.io/badge/Docker-2a1a4a?style=flat-square&logo=docker&logoColor=c9b3f0)
-![AWS](https://img.shields.io/badge/AWS-2a1a4a?style=flat-square&logo=amazonwebservices&logoColor=c9b3f0)
-![JavaScript](https://img.shields.io/badge/JavaScript-2a1a4a?style=flat-square&logo=javascript&logoColor=c9b3f0)
-![HTML5](https://img.shields.io/badge/HTML5-2a1a4a?style=flat-square&logo=html5&logoColor=c9b3f0)
-![CSS3](https://img.shields.io/badge/CSS3-2a1a4a?style=flat-square&logo=css3&logoColor=c9b3f0)
-![Git](https://img.shields.io/badge/Git-2a1a4a?style=flat-square&logo=git&logoColor=c9b3f0)
-![Jira](https://img.shields.io/badge/Jira-2a1a4a?style=flat-square&logo=jira&logoColor=c9b3f0)
+**📊 Datos e IA**
+
+<img src="https://img.shields.io/badge/Python-2a1a4a?style=flat-square&logo=python&logoColor=c9b3f0" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-2a1a4a?style=flat-square&logo=pandas&logoColor=c9b3f0" alt="Pandas" />
+<img src="https://img.shields.io/badge/SQL-2a1a4a?style=flat-square&logo=postgresql&logoColor=c9b3f0" alt="SQL" />
+<img src="https://img.shields.io/badge/Power%20BI-2a1a4a?style=flat-square&logo=powerbi&logoColor=c9b3f0" alt="Power BI" />
+
+**💻 Desarrollo y nube**
+
+<img src="https://img.shields.io/badge/Flask-2a1a4a?style=flat-square&logo=flask&logoColor=c9b3f0" alt="Flask" />
+<img src="https://img.shields.io/badge/Docker-2a1a4a?style=flat-square&logo=docker&logoColor=c9b3f0" alt="Docker" />
+<img src="https://img.shields.io/badge/AWS-2a1a4a?style=flat-square&logo=amazonwebservices&logoColor=c9b3f0" alt="AWS" />
+<img src="https://img.shields.io/badge/JavaScript-2a1a4a?style=flat-square&logo=javascript&logoColor=c9b3f0" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-2a1a4a?style=flat-square&logo=html5&logoColor=c9b3f0" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-2a1a4a?style=flat-square&logo=css3&logoColor=c9b3f0" alt="CSS3" />
+<img src="https://img.shields.io/badge/Git-2a1a4a?style=flat-square&logo=git&logoColor=c9b3f0" alt="Git" />
+
+**🧪 QA y procesos**
+
+<img src="https://img.shields.io/badge/Jira-2a1a4a?style=flat-square&logo=jira&logoColor=c9b3f0" alt="Jira" />
+<img src="https://img.shields.io/badge/Zephyr-2a1a4a?style=flat-square" alt="Zephyr" />
+<img src="https://img.shields.io/badge/Gherkin-2a1a4a?style=flat-square&logo=cucumber&logoColor=c9b3f0" alt="Gherkin" />
+<img src="https://img.shields.io/badge/Caja%20negra-2a1a4a?style=flat-square" alt="Caja negra" />
 
 </div>
 
 ---
 
-## Formación y certificaciones
+## 🎓 Formación y certificaciones
 
 - **Tecnicatura Superior en Ciencia de Datos e IA** · IFTS 12 (en curso)
 - **Diplomado Técnico en Big Data** · Capacítate para el Empleo (481 horas)
@@ -75,7 +95,7 @@ Creo que la tecnología tiene sentido cuando mejora la vida de las personas. Por
 
 ---
 
-## Trabajemos juntas
+## 💌 Trabajemos juntas
 
 Estoy abierta a colaboraciones, oportunidades y conversaciones sobre datos, IA y tecnología. Además, en **[CG Studio](https://cgstudio-design.vercel.app/)** hago diseño y desarrollo web a medida.
 
